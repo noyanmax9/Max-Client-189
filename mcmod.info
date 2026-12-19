@@ -1,0 +1,18 @@
+[
+  {
+    "modid": "maxclient",
+    "name": "MAX CLIENT",
+    "description": "A lightweight client-side HUD and utility mod for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "MAX CLIENT"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
